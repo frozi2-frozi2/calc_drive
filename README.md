@@ -1,3 +1,4 @@
 # calc_drive
-calculation important parameters for siemens  drive 
+Программа доступна с русским и немецким интерфейсом. 
 Для работы требуется установленный пакет python3-tk (если вы используете Linux)
+
